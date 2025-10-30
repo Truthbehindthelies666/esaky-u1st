@@ -1,0 +1,20 @@
+{
+  "name": "esaky-u1st",
+  "version": "1.0.0",
+  "description": "ESAKY.U1st - Raw, unapologetic truth-telling website",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "build": "echo 'Static site ready for deployment'"
+  },
+  "keywords": [
+    "truth",
+    "rants",
+    "conspiracies",
+    "parenting",
+    "systems",
+    "ai"
+  ],
+  "author": "ESAKY",
+  "license": "MIT"
+}
